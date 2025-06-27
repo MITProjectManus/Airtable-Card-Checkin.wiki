@@ -14,7 +14,7 @@
   * The Pi may reboot a couple of times, especially if you applied a custom configuration
   * After it is fully booted launch a shell or connect to it remotely via SSH
 3. Run updates and install generally available packages
-  * Bring everything current with `sudo apt update` and `sudo apt full-upgrade`
+  * Bring everything current with `sudo apt update` and `sudo apt full-upgrade` and `sudo apt autoremove --purge`
   * REQUIRED
     * Switch from Wayland to X11 with `sudo raspi-config` then select `Advanced Options` > `Wayland` > `X11` (reboot when `raspi-config` asks)
     * Choose and configure the LXDE desktop environment with `sudo update-alternatives --config x-session-manager`
