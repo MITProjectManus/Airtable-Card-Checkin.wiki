@@ -17,8 +17,9 @@
   * Bring everything current with `sudo apt update` and `sudo apt full-upgrade`
   * REQUIRED
     * Switch from Wayland to X11 with `sudo raspi-config` then select `Advanced Options` > `Wayland` > `X11` (reboot when `raspi-config` asks)
-    * `sudo update-alternatives --config x-session-manager` to switch to `lxe`, option 1
-    * Switch screen orientation to `right` via `display` > `touchscreen`
+    * Choose and configure the LXDE desktop environment with `sudo update-alternatives --config x-session-manager`
+      * Switch to `lxe` (option 1)
+      * Switch screen orientation to `right` via `display` > `touchscreen`
     * `sudo apt install unclutter` (used to hide mouse pointer when not in use)
   * OPTIONAL:
     * Enable VNC for remote GUI access via `sudo raspi-config` then select `Interface Options` > `VNC` > Enable VNC Serve `Yes`
