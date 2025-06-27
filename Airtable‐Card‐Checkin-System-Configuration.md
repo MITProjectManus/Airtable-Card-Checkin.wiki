@@ -1,5 +1,3 @@
-# Airtable-Card-Checkin System Configuration
-
 The way we deploy this code as a standard checkin system in our makerspaces involves hardware and software. This wiki documents the hardware setup, software, and related tools.
 
 ## Hardware Setup
