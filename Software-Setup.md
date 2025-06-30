@@ -17,19 +17,36 @@
   * Bring everything current with `sudo apt update` and `sudo apt full-upgrade` and `sudo apt autoremove --purge`
   * REQUIRED
     * Switch from Wayland to X11 with `sudo raspi-config` then select `Advanced Options` > `Wayland` > `X11` (reboot when `raspi-config` asks)
-    * Choose and configure the LXDE desktop environment with `sudo update-alternatives --config x-session-manager`
-      * Switch to `lxe` (option 1)
+    * Choose the `x-session-manager` 
+      * Run `sudo update-alternatives --config x-session-manager`
+      * Select `1 /usr/bin/lxsession`
+    * Rotate screen into portrait mode
+      * Run ``
       * Switch screen orientation to `right` via `display` > `touchscreen`
-    * `sudo apt install unclutter` (used to hide mouse pointer when not in use)
+    * Run `sudo apt install unclutter` (used to hide mouse pointer when not in use)
   * OPTIONAL:
     * Enable VNC for remote GUI access via `sudo raspi-config` then select `Interface Options` > `VNC` > Enable VNC Serve `Yes`
-    * Activate [Raspberry Pi Connect](https://connect.raspberrypi.com/) or another remote fleet management tool
-
-
-
-## Installing Support Software
+    * If you use a management tool for multiple Pis, activate [Raspberry Pi Connect](https://connect.raspberrypi.com/) or another remote management tool
 
 ## Installing Airtable-Card-Checkin
+
+### Copy Current Checkin Code
+
+We will install the checkin code using `git`. This should already be installed on your Pi if you are using the standard image.
+
+* Run `cd && git clone https://github.com/MITProjectManus/Airtable-Card-Checkin.git`
+
+You should now have a new directory `Airtable-Card-Checkin` in the `/home/pi` directory containing the current checkin code. 
+
+### Install Python Dependencies
+
+* Run `cd Airtable-Card-Checkin` to change into the repo directory
+* Run `pip install --break-system-packages -r requirements.txt` to install package dependencies globally
+
+### Create a Launch Script
+
+
+
 
 ## Creating Launch Scripts
 
